@@ -1,29 +1,29 @@
 {
-  "asof_utc": "2026-12-10T09:10:58Z",
+  "asof_utc": "2026-12-11T10:46:04Z",
   "series": {
     "BAMLH0A0HYM2": {
-      "date": "2026-12-08",
-      "value": "3.6",
+      "date": "2026-12-09",
+      "value": "3.65",
       "kind": "level"
     },
     "BAMLC0A0CM": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "value": "0.95",
       "kind": "level"
     },
     "T5YIFR": {
-      "date": "2026-12-09",
-      "value": "2.08",
+      "date": "2026-12-10",
+      "value": "2.12",
       "kind": "level"
     },
     "CPIAUCSL": {
-      "date": "2026-10-01",
-      "value": ".",
+      "date": "2026-11-01",
+      "value": "3.73251",
       "kind": "yoy_pct"
     },
     "CPILFESL": {
-      "date": "2026-10-01",
-      "value": ".",
+      "date": "2026-11-01",
+      "value": "2.92681",
       "kind": "yoy_pct"
     },
     "PCEPI": {
