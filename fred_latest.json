@@ -1,18 +1,18 @@
 {
-  "asof_utc": "2026-12-16T09:25:01Z",
+  "asof_utc": "2026-12-17T01:41:54Z",
   "series": {
     "BAMLH0A0HYM2": {
-      "date": "2026-12-14",
-      "value": "3.85",
+      "date": "2026-12-15",
+      "value": "3.91",
       "kind": "level"
     },
     "BAMLC0A0CM": {
-      "date": "2026-12-14",
-      "value": "1.01",
+      "date": "2026-12-15",
+      "value": "1.03",
       "kind": "level"
     },
     "T5YIFR": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "value": "2.11",
       "kind": "level"
     },
